@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-28T03:47+00:00",
+ "generated_utc": "2026-11-28T21:28+00:00",
  "window_days": 21,
  "note": "consensus home-win probability, de-vigged median across books; series starts when a game first appears on the board",
  "games": {
@@ -83,6 +83,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.7328
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.7328
    }
   ],
   "Baltimore Ravens @ Houston Texans": [
@@ -164,6 +168,10 @@
    },
    {
     "t": "2026-11-28T03:47Z",
+    "p": 0.7269
+   },
+   {
+    "t": "2026-11-28T21:28Z",
     "p": 0.7269
    }
   ],
@@ -251,6 +259,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.8163
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.8163
    }
   ],
   "New York Giants @ Indianapolis Colts": [
@@ -333,6 +345,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.3111
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.3053
    }
   ],
   "Tennessee Titans @ Jacksonville Jaguars": [
@@ -419,6 +435,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.8737
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.8769
    }
   ],
   "New York Jets @ Miami Dolphins": [
@@ -505,6 +525,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.3189
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.3173
    }
   ],
   "New England Patriots @ Los Angeles Chargers": [
@@ -591,6 +615,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.4173
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.4128
    }
   ],
   "Washington Commanders @ Arizona Cardinals": [
@@ -677,6 +705,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.2598
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.2611
    }
   ],
   "Seattle Seahawks @ San Francisco 49ers": [
@@ -759,6 +791,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.4787
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.4783
    }
   ],
   "Las Vegas Raiders @ Cleveland Browns": [
@@ -845,6 +881,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.6729
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.6742
    }
   ],
   "Carolina Panthers @ Tampa Bay Buccaneers": [
@@ -931,6 +971,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.594
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.5971
    }
   ],
   "Kansas City Chiefs @ Los Angeles Rams": [
@@ -957,6 +1001,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.4973
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.4957
    }
   ],
   "Detroit Lions @ Atlanta Falcons": [
@@ -983,6 +1031,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.3614
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.3585
    }
   ],
   "Jacksonville Jaguars @ Chicago Bears": [
@@ -1009,6 +1061,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.5903
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.5881
    }
   ],
   "Cincinnati Bengals @ Cleveland Browns": [
@@ -1043,6 +1099,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.3194
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.3211
    }
   ],
   "Green Bay Packers @ New Orleans Saints": [
@@ -1073,6 +1133,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.331
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.33
    }
   ],
   "Los Angeles Chargers @ Tampa Bay Buccaneers": [
@@ -1107,6 +1171,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.6958
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.6928
    }
   ],
   "Washington Commanders @ Tennessee Titans": [
@@ -1141,6 +1209,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.3403
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.3395
    }
   ],
   "Philadelphia Eagles @ Arizona Cardinals": [
@@ -1167,6 +1239,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.3903
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.392
    }
   ],
   "Buffalo Bills @ New England Patriots": [
@@ -1197,6 +1273,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.1469
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.143
    }
   ],
   "Carolina Panthers @ Minnesota Vikings": [
@@ -1231,6 +1311,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.669
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.6698
    }
   ],
   "Dallas Cowboys @ Seattle Seahawks": [
@@ -1257,6 +1341,10 @@
    {
     "t": "2026-11-28T03:47Z",
     "p": 0.7144
+   },
+   {
+    "t": "2026-11-28T21:28Z",
+    "p": 0.7088
    }
   ]
  }
