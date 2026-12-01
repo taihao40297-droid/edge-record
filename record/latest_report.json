@@ -1,13 +1,13 @@
 {
- "generated_utc": "2026-12-01T04:22+00:00",
+ "generated_utc": "2026-12-01T10:31+00:00",
  "slate": [
   {
    "home": "Los Angeles Rams",
    "away": "Kansas City Chiefs",
    "model": 0.6206753886179406,
-   "market": 0.4493432675320685,
-   "blend": 0.5007429038578302,
-   "edge": 0.1713321210858721,
+   "market": 0.4485826296743064,
+   "blend": 0.5002104573573967,
+   "edge": 0.17209275894363418,
    "kickoff": "2026-12-04T01:15:00+00:00"
   },
   {
@@ -23,9 +23,9 @@
    "home": "Chicago Bears",
    "away": "Jacksonville Jaguars",
    "model": 0.5903686852834847,
-   "market": 0.6327719387109029,
-   "blend": 0.6200509626826775,
-   "edge": -0.04240325342741813,
+   "market": 0.6321695760598504,
+   "blend": 0.6196293088269407,
+   "edge": -0.04180089077636562,
    "kickoff": "2026-12-06T18:00:00+00:00"
   },
   {
@@ -41,9 +41,9 @@
    "home": "Denver Broncos",
    "away": "Miami Dolphins",
    "model": 0.8687434797592027,
-   "market": 0.8955981941309255,
-   "blend": 0.8875417798194087,
-   "edge": -0.02685471437172271,
+   "market": 0.8943816928267566,
+   "blend": 0.8866902289064904,
+   "edge": -0.025638213067553872,
    "kickoff": "2026-12-06T18:00:00+00:00"
   },
   {
@@ -53,6 +53,15 @@
    "market": 0.2620193772469685,
    "blend": 0.2913003824494095,
    "edge": 0.0976033506748033,
+   "kickoff": "2026-12-06T18:00:00+00:00"
+  },
+  {
+   "home": "Tampa Bay Buccaneers",
+   "away": "Los Angeles Chargers",
+   "model": 0.6680094716760562,
+   "market": 0.747191011235955,
+   "blend": 0.7234365493679853,
+   "edge": -0.07918153955989882,
    "kickoff": "2026-12-06T18:00:00+00:00"
   },
   {
@@ -86,18 +95,27 @@
    "home": "New England Patriots",
    "away": "Buffalo Bills",
    "model": 0.3381821992982984,
-   "market": 0.19462629224275205,
-   "blend": 0.23769306435941595,
-   "edge": 0.14355590705554636,
+   "market": 0.20451339915373767,
+   "blend": 0.2446140391971059,
+   "edge": 0.13366880014456073,
+   "kickoff": "2026-12-06T21:25:00+00:00"
+  },
+  {
+   "home": "Minnesota Vikings",
+   "away": "Carolina Panthers",
+   "model": 0.7188956740774886,
+   "market": 0.7190901441590274,
+   "blend": 0.7190318031345658,
+   "edge": -0.00019447008153883338,
    "kickoff": "2026-12-06T21:25:00+00:00"
   },
   {
    "home": "Pittsburgh Steelers",
    "away": "Houston Texans",
    "model": 0.5931391687001275,
-   "market": 0.42016806722689076,
-   "blend": 0.47205939766886185,
-   "edge": 0.17297110147323674,
+   "market": 0.42752055387278237,
+   "blend": 0.4772061383209859,
+   "edge": 0.16561861482734513,
    "kickoff": "2026-12-07T01:20:00+00:00"
   },
   {
@@ -112,28 +130,28 @@
  ],
  "divergence": [
   {
-   "away": "Houston Texans",
-   "home": "Pittsburgh Steelers",
-   "model": 0.5931391687001275,
-   "market": 0.42016806722689076,
-   "qb": null,
-   "story": "Our model prices Pittsburgh Steelers 17 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drew Allar \u2014 Out (3d ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: +7% around 2026-11-30 03:14 UTC \u2014 our snapshot archive has the full path."
-  },
-  {
    "away": "Kansas City Chiefs",
    "home": "Los Angeles Rams",
    "model": 0.6206753886179406,
-   "market": 0.4493432675320685,
+   "market": 0.4485826296743064,
    "qb": null,
    "story": "Our model prices Los Angeles Rams 17 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Ty Simpson \u2014 Out (5d ago). QB uncertainty moves lines faster than anything. The line itself moved 3% in the last 48h (48% \u2192 45%), so whatever it is, money is acting on it."
+  },
+  {
+   "away": "Houston Texans",
+   "home": "Pittsburgh Steelers",
+   "model": 0.5931391687001275,
+   "market": 0.42752055387278237,
+   "qb": null,
+   "story": "Our model prices Pittsburgh Steelers 17 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drew Allar \u2014 Out (4d ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: +7% around 2026-11-30 03:14 UTC \u2014 our snapshot archive has the full path."
   },
   {
    "away": "Buffalo Bills",
    "home": "New England Patriots",
    "model": 0.3381821992982984,
-   "market": 0.19462629224275205,
+   "market": 0.20451339915373767,
    "qb": null,
-   "story": "Our model prices New England Patriots 14 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drake Maye \u2014 Out (7d ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: +3% around 2026-11-30 03:14 UTC \u2014 our snapshot archive has the full path."
+   "story": "Our model prices New England Patriots 13 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drake Maye \u2014 Out (8d ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: +3% around 2026-11-30 03:14 UTC \u2014 our snapshot archive has the full path."
   }
  ]
 }
