@@ -1,4 +1,4 @@
-# 🏈 NFL Edge Daily — 2026-12-01 (UTC)
+# 🏈 NFL Edge Daily — 2026-12-02 (UTC)
 
 ## ⚠️ 模型–市場分歧榜（市場可能知道模型不知道的事）
 
@@ -6,40 +6,54 @@
 
 - **Kansas City Chiefs @ Los Angeles Rams** — 模型 62% vs 市場 45%（分歧 +17%，9 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：LA: 🚨 QB Ty Simpson — Out (5d ago)；· OL Dylan McMahon — IR (14d ago)；· WR Davante Adams — IR (3d ago)；· TE Tyler Higbee — Out (8h ago) ｜ KC: 🚨 QB Garrett Nussmeier — Out (4d ago)；· DL Marcus Harris — Out (23d ago)；· DT Omarr Norman-Lott — Out (5d ago)；· RB Ben VanSumeren — IR (7d ago)
-- **Houston Texans @ Pittsburgh Steelers** — 模型 59% vs 市場 43%（分歧 +17%，9 家賠率）
+  - 日級狀態（Sleeper）：LA: · OL Dylan McMahon — IR (15d ago)；· WR Davante Adams — IR (4d ago)；· TE Tyler Higbee — Questionable (16h ago)；· TE Terrance Ferguson — IR (9d ago) ｜ KC: · DT Omarr Norman-Lott — Questionable (6d ago)；· RB Ben VanSumeren — IR (8d ago)；· OL Trey Smith — Questionable (5d ago)；· TE Jared Wiley — IR (13d ago)
+- **Minnesota Vikings @ New England Patriots** — 模型 48% vs 市場 31%（分歧 +17%，3 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：PIT: 🚨 QB Drew Allar — Out (4d ago)；· DL Jack Sawyer — Questionable (4d ago)；· LB Alex Highsmith — Out (4d ago)；· CB Brandin Echols — Questionable (4d ago) ｜ HOU: · WR Kayshon Boutte — Out (4d ago)；· LB Azeez Al-Shaair — IR (10h ago)；· OL Blake Fisher — Out (26d ago)；· LB Jake Hansen — Questionable (39h ago)
-- **Buffalo Bills @ New England Patriots** — 模型 34% vs 市場 20%（分歧 +13%，9 家賠率）
+  - 日級狀態（Sleeper）：NE: 🚨 QB Drake Maye — Out (9d ago)；· RB TreVeyon Henderson — IR (14d ago)；· WR A.J. Brown — IR (3d ago)；· WR Mack Hollins — Questionable (43h ago) ｜ MIN: · RB Demond Claiborne — IR (21d ago)；· DE Bo Richter — IR (10d ago)；· T Christian Darrisaw — Questionable (4d ago)；· CB Isaiah Rodgers — Questionable (27h ago)
+- **Denver Broncos @ New York Jets** — 模型 24% vs 市場 39%（分歧 -15%，3 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：NE: 🚨 QB Drake Maye — Out (8d ago)；· RB TreVeyon Henderson — IR (13d ago)；· OL Marcus Bryant — Out (27d ago)；· WR A.J. Brown — IR (2d ago) ｜ BUF: · DT Greg Gaines — Out (19d ago)；· DB Christian Benford — Out (4d ago)；· WR Joshua Palmer — IR (20d ago)；· WR Skyler Bell — Out (9d ago)
+  - 日級狀態（Sleeper）：NYJ: · DL Nate Lynn — Out (14h ago)；· T Max Mitchell — IR (28d ago)；· LB David Bailey — Questionable (27h ago)；· LB Jamien Sherwood — Questionable (3d ago) ｜ DEN: · DE Jonah Elliss — IR (7d ago)；· DL Eyioma Uwazurike — IR (24d ago)；· DB Taylor Rapp — Questionable (6d ago)；· TE Caleb Lohner — IR (6d ago)
 
 ## 📈 48 小時盤口異動（≥2%）
 
-- Kansas City Chiefs @ Los Angeles Rams: 主隊隱含 48% → 45% (-3%)
-
-## 🚨 QB 缺陣調整（模型勝率已下修 110 Elo，回測校準）
-
-- **Cincinnati Bengals @ Cleveland Browns** — CLE: Deshaun Watson
+- Cincinnati Bengals @ Cleveland Browns: 主隊隱含 25% → 27% (+2%)
+  - Trending 突波（24h vs 7日基線）：WR Jerry Jeudy(CLE) 452,439 adds/24h；QB Deshaun Watson(CLE) 971,472 drops/24h；DEF ?(CLE) 318,185 drops/24h
+- Houston Texans @ Pittsburgh Steelers: 主隊隱含 42% → 45% (+3%)
+  - Trending 突波（24h vs 7日基線）：WR Xavier Hutchinson(HOU) 354,172 drops/24h；DEF ?(HOU) 177,175 drops/24h
 
 ## 全場次
 
 | 開賽 | 對戰 | 模型 | 市場 | 混合 |
 |---|---|---|---|---|
 | 12/04 | Kansas City Chiefs @ Los Angeles Rams | 62% | 45% | **50%** |
-| 12/06 | Detroit Lions @ Atlanta Falcons | 28% | 32% | **30%** |
+| 12/06 | Detroit Lions @ Atlanta Falcons | 28% | 31% | **30%** |
 | 12/06 | Jacksonville Jaguars @ Chicago Bears | 59% | 63% | **62%** |
-| 12/06 | Cincinnati Bengals @ Cleveland Browns | 20% | 25% | **24%** |
-| 12/06 | Miami Dolphins @ Denver Broncos | 87% | 89% | **89%** |
-| 12/06 | Green Bay Packers @ New Orleans Saints | 36% | 26% | **29%** |
-| 12/06 | Los Angeles Chargers @ Tampa Bay Buccaneers | 67% | 75% | **72%** |
-| 12/06 | San Francisco 49ers @ New York Giants | 31% | 30% | **30%** |
-| 12/06 | Washington Commanders @ Tennessee Titans | 29% | 31% | **30%** |
+| 12/06 | Cincinnati Bengals @ Cleveland Browns | 32% | 27% | **29%** |
+| 12/06 | Green Bay Packers @ New Orleans Saints | 36% | 27% | **30%** |
+| 12/06 | Los Angeles Chargers @ Tampa Bay Buccaneers | 67% | 74% | **72%** |
+| 12/06 | San Francisco 49ers @ New York Giants | 31% | 29% | **29%** |
+| 12/06 | Washington Commanders @ Tennessee Titans | 29% | 33% | **31%** |
 | 12/06 | Philadelphia Eagles @ Arizona Cardinals | 43% | 33% | **36%** |
+| 12/06 | Miami Dolphins @ Denver Broncos | 87% | 91% | **90%** |
 | 12/06 | Buffalo Bills @ New England Patriots | 34% | 20% | **24%** |
-| 12/06 | Carolina Panthers @ Minnesota Vikings | 72% | 72% | **72%** |
-| 12/07 | Houston Texans @ Pittsburgh Steelers | 59% | 43% | **48%** |
-| 12/08 | Dallas Cowboys @ Seattle Seahawks | 78% | 73% | **74%** |
+| 12/06 | Carolina Panthers @ Minnesota Vikings | 72% | 71% | **71%** |
+| 12/07 | Houston Texans @ Pittsburgh Steelers | 59% | 45% | **49%** |
+| 12/08 | Dallas Cowboys @ Seattle Seahawks | 78% | 72% | **74%** |
+| 12/11 | Minnesota Vikings @ New England Patriots | 48% | 31% | **36%** |
+| 12/13 | Atlanta Falcons @ Cleveland Browns | 60% | 52% | **55%** |
+| 12/13 | Tampa Bay Buccaneers @ Baltimore Ravens | 56% | 56% | **56%** |
+| 12/13 | New Orleans Saints @ Carolina Panthers | 69% | 71% | **70%** |
+| 12/13 | Chicago Bears @ Miami Dolphins | 16% | 9% | **11%** |
+| 12/13 | Kansas City Chiefs @ Cincinnati Bengals | 58% | 52% | **54%** |
+| 12/13 | Denver Broncos @ New York Jets | 24% | 39% | **35%** |
+| 12/13 | Tennessee Titans @ Detroit Lions | 89% | 86% | **87%** |
+| 12/13 | Houston Texans @ Washington Commanders | 46% | 45% | **45%** |
+| 12/13 | Indianapolis Colts @ Philadelphia Eagles | 64% | 63% | **63%** |
+| 12/13 | Los Angeles Chargers @ Las Vegas Raiders | 63% | 63% | **63%** |
+| 12/13 | Los Angeles Rams @ San Francisco 49ers | 63% | 64% | **63%** |
+| 12/13 | New York Giants @ Seattle Seahawks | 73% | 74% | **73%** |
+| 12/14 | Buffalo Bills @ Green Bay Packers | 30% | 41% | **38%** |
+| 12/15 | Pittsburgh Steelers @ Jacksonville Jaguars | 63% | 72% | **69%** |
 
 ---
 Data: nflverse (CC-BY 4.0) · Odds: The Odds API
