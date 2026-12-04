@@ -1,22 +1,13 @@
 {
- "generated_utc": "2026-12-03T21:24+00:00",
+ "generated_utc": "2026-12-04T10:58+00:00",
  "slate": [
-  {
-   "home": "Los Angeles Rams",
-   "away": "Kansas City Chiefs",
-   "model": 0.6206753886179406,
-   "market": 0.4891657638136511,
-   "blend": 0.528618651254938,
-   "edge": 0.13150962480428946,
-   "kickoff": "2026-12-04T01:15:00+00:00"
-  },
   {
    "home": "Atlanta Falcons",
    "away": "Detroit Lions",
    "model": 0.27587879106948376,
-   "market": 0.31859070464767614,
-   "blend": 0.3057771305742184,
-   "edge": -0.04271191357819237,
+   "market": 0.32075471698113206,
+   "blend": 0.3072919392076376,
+   "edge": -0.044875925911648296,
    "kickoff": "2026-12-06T18:00:00+00:00"
   },
   {
@@ -41,9 +32,9 @@
    "home": "New Orleans Saints",
    "away": "Green Bay Packers",
    "model": 0.3596227279217718,
-   "market": 0.29659318637274557,
-   "blend": 0.3155020488374535,
-   "edge": 0.06302954154902624,
+   "market": 0.2966492468490624,
+   "blend": 0.31554129117087526,
+   "edge": 0.06297348107270939,
    "kickoff": "2026-12-06T18:00:00+00:00"
   },
   {
@@ -68,18 +59,18 @@
    "home": "Tennessee Titans",
    "away": "Washington Commanders",
    "model": 0.28864880632559814,
-   "market": 0.3508292327319118,
-   "blend": 0.33217510481001766,
-   "edge": -0.06218042640631366,
+   "market": 0.34676354029062084,
+   "blend": 0.32932912010111404,
+   "edge": -0.0581147339650227,
    "kickoff": "2026-12-06T18:00:00+00:00"
   },
   {
    "home": "Arizona Cardinals",
    "away": "Philadelphia Eagles",
    "model": 0.4299481906126281,
-   "market": 0.33635187580853815,
-   "blend": 0.3644307702497651,
-   "edge": 0.09359631480408998,
+   "market": 0.337909186906019,
+   "blend": 0.36552088801800175,
+   "edge": 0.09203900370660911,
    "kickoff": "2026-12-06T21:05:00+00:00"
   },
   {
@@ -95,27 +86,27 @@
    "home": "New England Patriots",
    "away": "Buffalo Bills",
    "model": 0.3381821992982984,
-   "market": 0.20721244728806162,
-   "blend": 0.24650337289113267,
-   "edge": 0.13096975201023678,
+   "market": 0.20510975170924794,
+   "blend": 0.24503148598596308,
+   "edge": 0.13307244758905046,
    "kickoff": "2026-12-06T21:25:00+00:00"
   },
   {
    "home": "Minnesota Vikings",
    "away": "Carolina Panthers",
    "model": 0.7188956740774886,
-   "market": 0.7362181387077652,
-   "blend": 0.7310213993186823,
-   "edge": -0.017322464630276646,
+   "market": 0.7351612400685464,
+   "blend": 0.7302815702712291,
+   "edge": -0.016265565991057884,
    "kickoff": "2026-12-06T21:25:00+00:00"
   },
   {
    "home": "Pittsburgh Steelers",
    "away": "Houston Texans",
    "model": 0.5931391687001275,
-   "market": 0.447405997144217,
-   "blend": 0.4911259486109901,
-   "edge": 0.14573317155591048,
+   "market": 0.44741888182877765,
+   "blend": 0.4911349678901826,
+   "edge": 0.14572028687134986,
    "kickoff": "2026-12-07T01:20:00+00:00"
   },
   {
@@ -175,10 +166,10 @@
   {
    "home": "Cincinnati Bengals",
    "away": "Kansas City Chiefs",
-   "model": 0.5838781931416298,
-   "market": 0.5236051502145922,
-   "blend": 0.5416870630927035,
-   "edge": 0.06027304292703761,
+   "model": 0.546281963545427,
+   "market": 0.5021960644489397,
+   "blend": 0.5154218341778859,
+   "edge": 0.0440858990964873,
    "kickoff": "2026-12-13T18:00:00+00:00"
   },
   {
@@ -227,15 +218,6 @@
    "kickoff": "2026-12-13T21:05:00+00:00"
   },
   {
-   "home": "San Francisco 49ers",
-   "away": "Los Angeles Rams",
-   "model": 0.6255773897696738,
-   "market": 0.6361132966168371,
-   "blend": 0.6329525245626881,
-   "edge": -0.010535906847163323,
-   "kickoff": "2026-12-13T21:25:00+00:00"
-  },
-  {
    "home": "Seattle Seahawks",
    "away": "New York Giants",
    "model": 0.7253981284146914,
@@ -270,7 +252,7 @@
    "model": 0.48172097159986077,
    "market": 0.29556650246305427,
    "qb": null,
-   "story": "Our model prices New England Patriots 19 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drake Maye \u2014 Out (10d ago). QB uncertainty moves lines faster than anything."
+   "story": "Our model prices New England Patriots 19 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drake Maye \u2014 Out (11d ago). QB uncertainty moves lines faster than anything."
   },
   {
    "away": "Denver Broncos",
@@ -284,7 +266,7 @@
    "away": "Houston Texans",
    "home": "Pittsburgh Steelers",
    "model": 0.5931391687001275,
-   "market": 0.447405997144217,
+   "market": 0.44741888182877765,
    "qb": null,
    "story": "Our model prices Pittsburgh Steelers 15 points higher than the market does. No obvious injury or roster signal \u2014 the market may be pricing scheme, matchup, or information that hasn't surfaced publicly. Sharpest recorded swing on this line: +7% around 2026-11-30 03:14 UTC \u2014 our snapshot archive has the full path."
   }
