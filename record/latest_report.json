@@ -1,15 +1,6 @@
 {
- "generated_utc": "2026-12-08T03:17+00:00",
+ "generated_utc": "2026-12-08T07:28+00:00",
  "slate": [
-  {
-   "home": "Seattle Seahawks",
-   "away": "Dallas Cowboys",
-   "model": 0.7777895811713965,
-   "market": 0.9495252373813095,
-   "blend": 0.8980045405183354,
-   "edge": -0.17173565620991293,
-   "kickoff": "2026-12-08T01:16:04+00:00"
-  },
   {
    "home": "New England Patriots",
    "away": "Minnesota Vikings",
@@ -50,9 +41,9 @@
    "home": "Miami Dolphins",
    "away": "Chicago Bears",
    "model": 0.13816667478185202,
-   "market": 0.08355049411127657,
-   "blend": 0.09993534831244921,
-   "edge": 0.05461618067057544,
+   "market": 0.08426966292134833,
+   "blend": 0.10043876647949944,
+   "edge": 0.05389701186050369,
    "kickoff": "2026-12-13T18:00:00+00:00"
   },
   {
@@ -86,27 +77,27 @@
    "home": "Washington Commanders",
    "away": "Houston Texans",
    "model": 0.2838278089632113,
-   "market": 0.43439716312056736,
-   "blend": 0.3892263568733605,
-   "edge": -0.15056935415735606,
+   "market": 0.42888402625820565,
+   "blend": 0.38536716106970736,
+   "edge": -0.14505621729499435,
    "kickoff": "2026-12-13T18:00:00+00:00"
   },
   {
    "home": "Philadelphia Eagles",
    "away": "Indianapolis Colts",
    "model": 0.6269098074585187,
-   "market": 0.5945739978661789,
-   "blend": 0.6042747407438809,
-   "edge": 0.032335809592339726,
+   "market": 0.5914071689469448,
+   "blend": 0.6020579605004169,
+   "edge": 0.03550263851157387,
    "kickoff": "2026-12-13T18:00:00+00:00"
   },
   {
    "home": "Las Vegas Raiders",
    "away": "Los Angeles Chargers",
    "model": 0.6482469689841157,
-   "market": 0.6169108459542216,
-   "blend": 0.6263116828631898,
-   "edge": 0.03133612302989408,
+   "market": 0.6130862225649216,
+   "blend": 0.6236344464906798,
+   "edge": 0.03516074641919409,
    "kickoff": "2026-12-13T21:05:00+00:00"
   },
   {
@@ -116,6 +107,15 @@
    "market": 0.7001620745542949,
    "blend": 0.6935926221674535,
    "edge": -0.02189817462280441,
+   "kickoff": "2026-12-13T21:25:00+00:00"
+  },
+  {
+   "home": "Seattle Seahawks",
+   "away": "New York Giants",
+   "model": 0.7564193402653486,
+   "market": 0.7375868236743086,
+   "blend": 0.7432365786516206,
+   "edge": 0.018832516591040016,
    "kickoff": "2026-12-13T21:25:00+00:00"
   },
   {
@@ -144,15 +144,7 @@
    "model": 0.23584550281716715,
    "market": 0.4080375702517515,
    "qb": null,
-   "story": "Our model prices New York Jets 17 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Sam Ehlinger \u2014 Out (31h ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: +4% around 2026-12-08 03:17 UTC \u2014 our snapshot archive has the full path."
-  },
-  {
-   "away": "Dallas Cowboys",
-   "home": "Seattle Seahawks",
-   "model": 0.7777895811713965,
-   "market": 0.9495252373813095,
-   "qb": null,
-   "story": "Our model prices Seattle Seahawks 17 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drew Lock \u2014 IR (3d ago). QB uncertainty moves lines faster than anything. The line itself moved 21% in the last 48h (74% \u2192 95%), so whatever it is, money is acting on it."
+   "story": "Our model prices New York Jets 17 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Sam Ehlinger \u2014 Out (35h ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: +4% around 2026-12-08 03:17 UTC \u2014 our snapshot archive has the full path."
   },
   {
    "away": "Minnesota Vikings",
@@ -161,6 +153,14 @@
    "market": 0.32579625577437393,
    "qb": null,
    "story": "Our model prices New England Patriots 16 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drake Maye \u2014 Out (14d ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: +2% around 2026-12-07 03:11 UTC \u2014 our snapshot archive has the full path."
+  },
+  {
+   "away": "Houston Texans",
+   "home": "Washington Commanders",
+   "model": 0.2838278089632113,
+   "market": 0.42888402625820565,
+   "qb": "WAS: Jayden Daniels",
+   "story": "Our model prices Washington Commanders 15 points lower than the market does. The starting-QB absence (WAS: Jayden Daniels) is already baked into our number (-110 Elo, backtest-calibrated), so the remaining gap is the market pricing something else."
   }
  ]
 }
