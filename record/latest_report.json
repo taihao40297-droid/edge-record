@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-10T04:50+00:00",
+ "generated_utc": "2026-12-10T10:15+00:00",
  "slate": [
   {
    "home": "New England Patriots",
@@ -32,9 +32,9 @@
    "home": "Carolina Panthers",
    "away": "New Orleans Saints",
    "model": 0.6917008066491319,
-   "market": 0.6836831712133401,
-   "blend": 0.6860884618440777,
-   "edge": 0.008017635435791814,
+   "market": 0.6841382467383841,
+   "blend": 0.6864070147116084,
+   "edge": 0.007562559910747835,
    "kickoff": "2026-12-13T18:00:00+00:00"
   },
   {
@@ -50,18 +50,18 @@
    "home": "Cincinnati Bengals",
    "away": "Kansas City Chiefs",
    "model": 0.4851570157618265,
-   "market": 0.42881646655231564,
-   "blend": 0.4457186313151689,
-   "edge": 0.05634054920951087,
+   "market": 0.4255319148936171,
+   "blend": 0.44341944515407994,
+   "edge": 0.059625100868209435,
    "kickoff": "2026-12-13T18:00:00+00:00"
   },
   {
    "home": "New York Jets",
    "away": "Denver Broncos",
    "model": 0.23584550281716715,
-   "market": 0.4170073589533933,
-   "blend": 0.3626588021125255,
-   "edge": -0.18116185613622615,
+   "market": 0.41595302177636406,
+   "blend": 0.361920766088605,
+   "edge": -0.1801075189591969,
    "kickoff": "2026-12-13T18:00:00+00:00"
   },
   {
@@ -104,27 +104,27 @@
    "home": "San Francisco 49ers",
    "away": "Los Angeles Rams",
    "model": 0.6782638999314905,
-   "market": 0.7006060901102646,
-   "blend": 0.6939034330566324,
-   "edge": -0.022342190178774146,
+   "market": 0.6888888888888889,
+   "blend": 0.6857013922016694,
+   "edge": -0.010624988957398385,
    "kickoff": "2026-12-13T21:25:00+00:00"
   },
   {
    "home": "Seattle Seahawks",
    "away": "New York Giants",
    "model": 0.7564193402653486,
-   "market": 0.7534422030099264,
-   "blend": 0.754335344186553,
-   "edge": 0.0029771372554222575,
+   "market": 0.7535529887688295,
+   "blend": 0.7544128942177852,
+   "edge": 0.0028663514965191483,
    "kickoff": "2026-12-13T21:25:00+00:00"
   },
   {
    "home": "Green Bay Packers",
    "away": "Buffalo Bills",
    "model": 0.34498518739565215,
-   "market": 0.42928940388105546,
-   "blend": 0.40399813893543446,
-   "edge": -0.08430421648540332,
+   "market": 0.4328697133125177,
+   "blend": 0.40650435553745806,
+   "edge": -0.08788452591686557,
    "kickoff": "2026-12-14T01:20:00+00:00"
   },
   {
@@ -288,15 +288,15 @@
    "model": 0.618571992562536,
    "market": 0.8125895711608423,
    "qb": null,
-   "story": "Our model prices Kansas City Chiefs 19 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drake Maye \u2014 Out (4h ago). QB uncertainty moves lines faster than anything."
+   "story": "Our model prices Kansas City Chiefs 19 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drake Maye \u2014 Out (10h ago). QB uncertainty moves lines faster than anything."
   },
   {
    "away": "Denver Broncos",
    "home": "New York Jets",
    "model": 0.23584550281716715,
-   "market": 0.4170073589533933,
+   "market": 0.41595302177636406,
    "qb": null,
-   "story": "Our model prices New York Jets 18 points lower than the market does. Fantasy managers are moving too (WR Omar Cooper Jr.(NYJ) 146,120 adds/24h), which usually tracks breaking roster news. Sharpest recorded swing on this line: +4% around 2026-12-08 03:17 UTC \u2014 our snapshot archive has the full path."
+   "story": "Our model prices New York Jets 18 points lower than the market does. No obvious injury or roster signal \u2014 the market may be pricing scheme, matchup, or information that hasn't surfaced publicly. Sharpest recorded swing on this line: +4% around 2026-12-08 03:17 UTC \u2014 our snapshot archive has the full path."
   },
   {
    "away": "Baltimore Ravens",
@@ -304,7 +304,7 @@
    "model": 0.7409515692192075,
    "market": 0.578989574979952,
    "qb": null,
-   "story": "Our model prices Pittsburgh Steelers 16 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Lamar Jackson \u2014 IR (9d ago). QB uncertainty moves lines faster than anything."
+   "story": "Our model prices Pittsburgh Steelers 16 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Lamar Jackson \u2014 IR (10d ago). QB uncertainty moves lines faster than anything."
   }
  ]
 }
