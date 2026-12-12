@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-12T06:52+00:00",
+ "generated_utc": "2026-12-12T11:45+00:00",
  "slate": [
   {
    "home": "Cleveland Browns",
@@ -257,9 +257,9 @@
    "home": "Minnesota Vikings",
    "away": "Detroit Lions",
    "model": 0.5661865780563883,
-   "market": 0.5506597906870925,
-   "blend": 0.5553178268978812,
-   "edge": 0.015526787369295802,
+   "market": 0.551441114716549,
+   "blend": 0.5558647537185007,
+   "edge": 0.014745463339839282,
    "kickoff": "2026-12-21T01:20:00+00:00"
   },
   {
@@ -279,7 +279,7 @@
    "model": 0.6274557466894426,
    "market": 0.8092485549132947,
    "qb": null,
-   "story": "Our model prices Kansas City Chiefs 18 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drake Maye \u2014 Out (23h ago). QB uncertainty moves lines faster than anything."
+   "story": "Our model prices Kansas City Chiefs 18 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Drake Maye \u2014 Out (28h ago). QB uncertainty moves lines faster than anything."
   },
   {
    "away": "Denver Broncos",
@@ -295,7 +295,7 @@
    "model": 0.7409515692192075,
    "market": 0.578989574979952,
    "qb": null,
-   "story": "Our model prices Pittsburgh Steelers 16 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Lamar Jackson \u2014 IR (11d ago). QB uncertainty moves lines faster than anything."
+   "story": "Our model prices Pittsburgh Steelers 16 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Lamar Jackson \u2014 IR (12d ago). QB uncertainty moves lines faster than anything."
   }
  ]
 }
