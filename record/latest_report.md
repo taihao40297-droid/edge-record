@@ -6,13 +6,13 @@
 
 - **New England Patriots @ Kansas City Chiefs** — 模型 63% vs 市場 81%（分歧 -18%，3 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：KC: · DT Omarr Norman-Lott — Out (28h ago)；· RB Ben VanSumeren — IR (18d ago)；· CB L'Jarius Sneed — IR (31h ago)；· TE Jared Wiley — IR (24d ago) ｜ NE: 🚨 QB Drake Maye — Out (46h ago)；· DT Eric Gregory — Out (14d ago)；· RB TreVeyon Henderson — IR (2d ago)；· DB Marcus Jones — Questionable (2d ago)
-- **Denver Broncos @ New York Jets** — 模型 24% vs 市場 41%（分歧 -18%，9 家賠率）
+  - 日級狀態（Sleeper）：KC: · DT Omarr Norman-Lott — Out (32h ago)；· RB Ben VanSumeren — IR (18d ago)；· CB L'Jarius Sneed — IR (35h ago)；· TE Jared Wiley — IR (24d ago) ｜ NE: 🚨 QB Drake Maye — Out (2d ago)；· DT Eric Gregory — Out (14d ago)；· RB TreVeyon Henderson — IR (2d ago)；· DB Marcus Jones — Questionable (2d ago)
+- **Denver Broncos @ New York Jets** — 模型 24% vs 市場 41%（分歧 -17%，9 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：NYJ: · OL Blake Freeland — Out (27h ago)；· LB Jamien Sherwood — Questionable (30h ago)；· LB Marcelino McCrary-Ball — IR (5h ago)；· G Anez Cooper — IR (5h ago) ｜ DEN: · DE Jonah Elliss — IR (18d ago)；· DL Eyioma Uwazurike — Questionable (5h ago)；· DB Taylor Rapp — Questionable (10d ago)；· TE Caleb Lohner — IR (3d ago)
+  - 日級狀態（Sleeper）：NYJ: · OL Blake Freeland — Out (31h ago)；· LB Jamien Sherwood — Questionable (34h ago)；· LB Marcelino McCrary-Ball — IR (2h ago)；· G Anez Cooper — IR (9h ago) ｜ DEN: · DE Jonah Elliss — IR (18d ago)；· DL Eyioma Uwazurike — Questionable (2h ago)；· DB Taylor Rapp — Questionable (10d ago)；· TE Caleb Lohner — IR (3d ago)
 - **Baltimore Ravens @ Pittsburgh Steelers** — 模型 74% vs 市場 58%（分歧 +16%，3 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：PIT: · DL Jack Sawyer — Out (9h ago)；· RB Rico Dowdle — Questionable (8h ago)；· CB Donte Kent — PUP (9h ago)；· CB Brandin Echols — Out (9h ago) ｜ BAL: 🚨 QB Lamar Jackson — IR (13h ago)；· OG Vega Ioane — Questionable (27h ago)；· DE Trey Hendrickson — Out (34h ago)；· CB Bilhal Kone — IR (3d ago)
+  - 日級狀態（Sleeper）：PIT: · DL Jack Sawyer — Out (13h ago)；· RB Rico Dowdle — Questionable (12h ago)；· CB Donte Kent — PUP (3h ago)；· CB Brandin Echols — Out (13h ago) ｜ BAL: 🚨 QB Lamar Jackson — IR (17h ago)；· OG Vega Ioane — Questionable (31h ago)；· DE Trey Hendrickson — Out (38h ago)；· CB Bilhal Kone — IR (3d ago)
 
 ## 全場次
 
@@ -26,9 +26,9 @@
 | 12/13 | Denver Broncos @ New York Jets | 24% | 41% | **36%** |
 | 12/13 | Tennessee Titans @ Detroit Lions | 88% | 80% | **83%** |
 | 12/13 | Houston Texans @ Washington Commanders | 43% | 40% | **41%** |
-| 12/13 | Indianapolis Colts @ Philadelphia Eagles | 63% | 58% | **59%** |
+| 12/13 | Indianapolis Colts @ Philadelphia Eagles | 63% | 58% | **60%** |
 | 12/13 | Los Angeles Chargers @ Las Vegas Raiders | 65% | 60% | **61%** |
-| 12/13 | Los Angeles Rams @ San Francisco 49ers | 68% | 69% | **68%** |
+| 12/13 | Los Angeles Rams @ San Francisco 49ers | 68% | 68% | **68%** |
 | 12/13 | New York Giants @ Seattle Seahawks | 76% | 79% | **78%** |
 | 12/14 | Buffalo Bills @ Green Bay Packers | 34% | 43% | **41%** |
 | 12/15 | Pittsburgh Steelers @ Jacksonville Jaguars | 59% | 72% | **68%** |
