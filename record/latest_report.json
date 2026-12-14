@@ -1,67 +1,67 @@
 {
- "generated_utc": "2026-12-14T04:45+00:00",
+ "generated_utc": "2026-12-14T09:54+00:00",
  "slate": [
-  {
-   "home": "Green Bay Packers",
-   "away": "Buffalo Bills",
-   "model": 0.34498518739565215,
-   "market": 0.06792779310157505,
-   "blend": 0.1510450113897982,
-   "edge": 0.2770573942940771,
-   "kickoff": "2026-12-14T01:22:57+00:00"
-  },
   {
    "home": "Jacksonville Jaguars",
    "away": "Pittsburgh Steelers",
    "model": 0.5871316700031699,
-   "market": 0.7147663277993125,
-   "blend": 0.6764759304604697,
-   "edge": -0.12763465779614258,
+   "market": 0.7095435684647302,
+   "blend": 0.6728199989262621,
+   "edge": -0.12241189846156031,
    "kickoff": "2026-12-15T01:15:00+00:00"
   },
   {
    "home": "Los Angeles Chargers",
    "away": "San Francisco 49ers",
    "model": 0.16214226164992068,
-   "market": 0.13807172814482488,
-   "blend": 0.14529288819635364,
-   "edge": 0.024070533505095804,
+   "market": 0.1408573146513416,
+   "blend": 0.14724279875091534,
+   "edge": 0.02128494699857908,
    "kickoff": "2026-12-18T01:15:00+00:00"
   },
   {
    "home": "Philadelphia Eagles",
    "away": "Seattle Seahawks",
    "model": 0.19808057691271458,
-   "market": 0.20142515343805262,
-   "blend": 0.20042178048045123,
-   "edge": -0.003344576525338039,
+   "market": 0.19660414662724449,
+   "blend": 0.1970470757128855,
+   "edge": 0.0014764302854700928,
    "kickoff": "2026-12-19T22:00:00+00:00"
+  },
+  {
+   "home": "Buffalo Bills",
+   "away": "Chicago Bears",
+   "model": 0.5958038829343485,
+   "market": 0.5616508121282673,
+   "blend": 0.5718967333700916,
+   "edge": 0.03415307080608121,
+   "kickoff": "2026-12-20T01:20:00+00:00"
   },
   {
    "home": "Washington Commanders",
    "away": "Atlanta Falcons",
    "model": 0.6718978346982134,
-   "market": 0.698007705239747,
-   "blend": 0.690174744077287,
-   "edge": -0.026109870541533575,
+   "market": 0.6974911329551414,
+   "blend": 0.689813143478063,
+   "edge": -0.02559329825692802,
    "kickoff": "2026-12-20T18:00:00+00:00"
   },
   {
    "home": "Pittsburgh Steelers",
    "away": "Baltimore Ravens",
    "model": 0.7496063025973276,
-   "market": 0.5876190927620041,
-   "blend": 0.6362152557126012,
-   "edge": 0.16198720983532355,
+   "market": 0.5911949685534592,
+   "blend": 0.6387183687666197,
+   "edge": 0.15841133404386842,
    "kickoff": "2026-12-20T18:00:00+00:00"
   },
   {
    "home": "Carolina Panthers",
    "away": "Cincinnati Bengals",
    "model": 0.4103257139509388,
-   "market": 0.3663590782853964,
-   "blend": 0.3795490689850591,
-   "edge": 0.04396663566554243,
+   "market": 0.36566154886501606,
+   "blend": 0.3790607983907929,
+   "edge": 0.04466416508592275,
    "kickoff": "2026-12-20T18:00:00+00:00"
   },
   {
@@ -74,48 +74,57 @@
    "kickoff": "2026-12-20T18:00:00+00:00"
   },
   {
+   "home": "Green Bay Packers",
+   "away": "Miami Dolphins",
+   "model": 0.8216647583797604,
+   "market": 0.8842056507642426,
+   "blend": 0.865443383048898,
+   "edge": -0.06254089238448224,
+   "kickoff": "2026-12-20T18:00:00+00:00"
+  },
+  {
    "home": "Houston Texans",
    "away": "Jacksonville Jaguars",
    "model": 0.43572906389801735,
-   "market": 0.4572564612326044,
-   "blend": 0.4507982420322283,
-   "edge": -0.02152739733458703,
+   "market": 0.4167769251124636,
+   "blend": 0.42246256674812976,
+   "edge": 0.01895213878555374,
    "kickoff": "2026-12-20T18:00:00+00:00"
   },
   {
    "home": "Tennessee Titans",
    "away": "Indianapolis Colts",
    "model": 0.4106309778832404,
-   "market": 0.5163804615911985,
-   "blend": 0.4846556164788111,
-   "edge": -0.10574948370795817,
+   "market": 0.5092955315815753,
+   "blend": 0.4796961654720748,
+   "edge": -0.09866455369833488,
    "kickoff": "2026-12-20T18:00:00+00:00"
   },
   {
    "home": "Tampa Bay Buccaneers",
    "away": "New Orleans Saints",
    "model": 0.7026140021121786,
-   "market": 0.7192259677621367,
-   "blend": 0.7142423780671492,
-   "edge": -0.016611965649958038,
+   "market": 0.7177509860593779,
+   "blend": 0.713209890875218,
+   "edge": -0.015136983947199312,
    "kickoff": "2026-12-20T18:00:00+00:00"
   },
   {
    "home": "Arizona Cardinals",
    "away": "New York Jets",
    "model": 0.5288133685220403,
-   "market": 0.38314176245210724,
-   "blend": 0.4268432442730872,
-   "edge": 0.14567160606993307,
+   "market": 0.382671714465768,
+   "blend": 0.4265142106826497,
+   "edge": 0.14614165405627233,
    "kickoff": "2026-12-20T21:05:00+00:00"
   },
   {
    "home": "Los Angeles Rams",
    "away": "Dallas Cowboys",
    "model": 0.7464282678527779,
-   "market": 0.6792452830188679,
-   "blend": 0.6994001784690409,
-   "edge": 0.06718298483391005,
+   "market": 0.6667521148423481,
+   "blend": 0.690654960745477,
+   "edge": 0.07967615301042985,
    "kickoff": "2026-12-20T21:25:00+00:00"
   },
   {
@@ -131,45 +140,45 @@
    "home": "Minnesota Vikings",
    "away": "Detroit Lions",
    "model": 0.5600938178547483,
-   "market": 0.6168582375478927,
-   "blend": 0.5998289116399493,
-   "edge": -0.056764419693144386,
+   "market": 0.6262549230405077,
+   "blend": 0.6064065914847798,
+   "edge": -0.06616110518575935,
    "kickoff": "2026-12-21T01:20:00+00:00"
   },
   {
    "home": "Kansas City Chiefs",
    "away": "New England Patriots",
    "model": 0.5916984106289012,
-   "market": 0.8206958488557744,
-   "blend": 0.7519966173877125,
-   "edge": -0.22899743822687324,
+   "market": 0.8219814241486069,
+   "blend": 0.7528965200926951,
+   "edge": -0.2302830135197057,
    "kickoff": "2026-12-22T01:15:00+00:00"
   }
  ],
  "divergence": [
   {
-   "away": "Buffalo Bills",
-   "home": "Green Bay Packers",
-   "model": 0.34498518739565215,
-   "market": 0.06792779310157505,
-   "qb": null,
-   "story": "Our model prices Green Bay Packers 28 points higher than the market does. No obvious injury or roster signal \u2014 the market may be pricing scheme, matchup, or information that hasn't surfaced publicly. The line itself moved 36% in the last 48h (43% \u2192 7%), so whatever it is, money is acting on it."
-  },
-  {
    "away": "New England Patriots",
    "home": "Kansas City Chiefs",
    "model": 0.5916984106289012,
-   "market": 0.8206958488557744,
+   "market": 0.8219814241486069,
    "qb": null,
-   "story": "Our model prices Kansas City Chiefs 23 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Patrick Mahomes \u2014 Questionable (6h ago). QB uncertainty moves lines faster than anything."
+   "story": "Our model prices Kansas City Chiefs 23 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Patrick Mahomes \u2014 Questionable (11h ago). QB uncertainty moves lines faster than anything."
   },
   {
    "away": "Baltimore Ravens",
    "home": "Pittsburgh Steelers",
    "model": 0.7496063025973276,
-   "market": 0.5876190927620041,
+   "market": 0.5911949685534592,
    "qb": null,
-   "story": "Our model prices Pittsburgh Steelers 16 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Lamar Jackson \u2014 IR (11h ago). QB uncertainty moves lines faster than anything."
+   "story": "Our model prices Pittsburgh Steelers 16 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Lamar Jackson \u2014 IR (16h ago). QB uncertainty moves lines faster than anything."
+  },
+  {
+   "away": "New York Jets",
+   "home": "Arizona Cardinals",
+   "model": 0.5288133685220403,
+   "market": 0.382671714465768,
+   "qb": null,
+   "story": "Our model prices Arizona Cardinals 15 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Joey Aguilar \u2014 Out (8d ago). QB uncertainty moves lines faster than anything."
   }
  ]
 }
