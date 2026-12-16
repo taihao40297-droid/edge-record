@@ -6,13 +6,13 @@
 
 - **New England Patriots @ New York Jets** — 模型 29% vs 市場 56%（分歧 -27%，3 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：NYJ: · OL Blake Freeland — IR (5h ago)；· LB Marcelino McCrary-Ball — IR (3d ago)；· G Anez Cooper — IR (3d ago)；· LB Trevin Wallace — Out (20d ago) ｜ NE: 🚨 QB Tommy DeVito — Questionable (13h ago)；🚨 QB Drake Maye — Out (40h ago)；· DT Eric Gregory — Out (33h ago)；· RB TreVeyon Henderson — IR (10h ago)
+  - 日級狀態（Sleeper）：NYJ: · OL Blake Freeland — IR (8h ago)；· LB Marcelino McCrary-Ball — IR (3d ago)；· G Anez Cooper — IR (3d ago) ｜ NE: 🚨 QB Tommy DeVito — Questionable (16h ago)；🚨 QB Drake Maye — Out (43h ago)；· RB TreVeyon Henderson — IR (13h ago)；· DB Marcus Jones — Questionable (16h ago)
 - **New England Patriots @ Kansas City Chiefs** — 模型 59% vs 市場 83%（分歧 -24%，9 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：KC: 🚨 QB Patrick Mahomes — Questionable (35h ago)；🚨 QB Garrett Nussmeier — Out (3d ago)；· K Harrison Butker — Out (3d ago)；· DT Omarr Norman-Lott — Out (4d ago) ｜ NE: 🚨 QB Tommy DeVito — Questionable (13h ago)；🚨 QB Drake Maye — Out (40h ago)；· DT Eric Gregory — Out (33h ago)；· RB TreVeyon Henderson — IR (10h ago)
+  - 日級狀態（Sleeper）：KC: 🚨 QB Patrick Mahomes — Questionable (38h ago)；· DT Omarr Norman-Lott — Questionable (4d ago)；· RB Ben VanSumeren — IR (22d ago)；· CB L'Jarius Sneed — IR (4d ago) ｜ NE: 🚨 QB Tommy DeVito — Questionable (16h ago)；🚨 QB Drake Maye — Out (43h ago)；· RB TreVeyon Henderson — IR (13h ago)；· DB Marcus Jones — Questionable (16h ago)
 - **Jacksonville Jaguars @ Houston Texans** — 模型 40% vs 市場 62%（分歧 -22%，9 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：HOU: · LB Jake Hummel — IR (10d ago)；· WR Kayshon Boutte — Out (4d ago)；· WR Josh Kelly — Out (30h ago)；· LB Azeez Al-Shaair — IR (15d ago) ｜ JAX: 🚨 QB Trevor Lawrence — Questionable (13h ago)；· WR Parker Washington — Out (3d ago)；· WR CJ Williams — Out (17d ago)；· DE Jalen McLeod — Questionable (10h ago)
+  - 日級狀態（Sleeper）：HOU: · LB Jake Hummel — IR (11d ago)；· WR Kayshon Boutte — Questionable (5d ago)；· LB Azeez Al-Shaair — IR (15d ago)；· OL Blake Fisher — Out (8h ago) ｜ JAX: 🚨 QB Trevor Lawrence — Questionable (16h ago)；· WR Parker Washington — Questionable (3d ago)；· DE Jalen McLeod — Questionable (13h ago)；· DE Matt Dickerson — IR (6d ago)
 
 ## 📈 48 小時盤口異動（≥2%）
 
@@ -20,12 +20,12 @@
 - Chicago Bears @ Buffalo Bills: 主隊隱含 56% → 58% (+2%)
 - Baltimore Ravens @ Pittsburgh Steelers: 主隊隱含 59% → 56% (-3%)
 - Jacksonville Jaguars @ Houston Texans: 主隊隱含 42% → 62% (+20%)
+  - Trending 突波（24h vs 7日基線）：RB Chris Rodriguez Jr.(JAX) 638,064 drops/24h
 - New York Jets @ Arizona Cardinals: 主隊隱含 38% → 34% (-4%)
-  - Trending 突波（24h vs 7日基線）：DEF ?(NYJ) 86,892 adds/24h
 - Dallas Cowboys @ Los Angeles Rams: 主隊隱含 67% → 63% (-4%)
-  - Trending 突波（24h vs 7日基線）：WR Konata Mumpfield(LAR) 171,270 drops/24h
+  - Trending 突波（24h vs 7日基線）：WR Konata Mumpfield(LAR) 187,218 drops/24h
 - Detroit Lions @ Minnesota Vikings: 主隊隱含 63% → 66% (+3%)
-  - Trending 突波（24h vs 7日基線）：RB Sione Vaki(DET) 1,273,517 drops/24h；RB Isiah Pacheco(DET) 225,224 drops/24h
+  - Trending 突波（24h vs 7日基線）：RB Sione Vaki(DET) 1,344,063 drops/24h；RB Isiah Pacheco(DET) 244,808 drops/24h
 
 ## 全場次
 
