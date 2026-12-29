@@ -4,44 +4,55 @@
 
 回測顯示：大幅分歧時市場正確率更高。分歧場 = 查傷兵/新聞的訊號，非逆勢訊號。
 
-- **New York Giants @ Detroit Lions** — 模型 74% vs 市場 94%（分歧 -19%，5 家賠率）
-  - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：DET: · OL Cade Mays — IR (5d ago)；· DE Tyler Lacy — Questionable (2h ago)；· DB Brian Branch — Out (0h ago)；· WR Isaac TeSlaa — Out (4h ago) ｜ NYG: 🚨 QB Jaxson Dart — IR (5d ago)；· WR LaJohntay Wester — Out (24d ago)；· WR Charlie Jones — Out (17d ago)；· K Dominic Zvada — Out (4h ago)
 - **Pittsburgh Steelers @ Tennessee Titans** — 模型 28% vs 市場 47%（分歧 -19%，9 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：TEN: · DE Truman Jones — Out (3d ago)；· DT John Franklin-Myers — Out (3d ago)；· OL Jackson Slater — IR (5d ago)；· DB James Williams Sr. — IR (12d ago) ｜ PIT: 🚨 QB Cooper Rush — Out (35h ago)；🚨 QB Mason Rudolph — Out (5h ago)；· CB Jamel Dean — Questionable (31h ago)；· CB Donte Kent — PUP (3d ago)
-- **Las Vegas Raiders @ Arizona Cardinals** — 模型 43% vs 市場 31%（分歧 +13%，9 家賠率）
+  - 日級狀態（Sleeper）：TEN: · DE Truman Jones — Out (4d ago)；· DT John Franklin-Myers — Out (4d ago)；· OL Jackson Slater — IR (6d ago)；· DB James Williams Sr. — IR (13d ago) ｜ PIT: 🚨 QB Cooper Rush — Out (2d ago)；🚨 QB Mason Rudolph — Out (22h ago)；· CB Jamel Dean — Questionable (2d ago)；· CB Donte Kent — PUP (4d ago)
+- **Las Vegas Raiders @ Arizona Cardinals** — 模型 43% vs 市場 29%（分歧 +14%，9 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：ARI: 🚨 QB Joey Aguilar — Out (22d ago)；🚨 QB Kedon Slovis — Out (3d ago)；· TE Lake McRee — Out (35h ago)；· OL Jon Gaines II — Out (3h ago) ｜ LV: · OL Jackson Powers-Johnson — IR (28d ago)；· DT JJ Pegues — Out (5d ago)；· DE Maxx Crosby — Out (32h ago)；· DE Kwity Paye — Questionable (28h ago)
+  - 日級狀態（Sleeper）：ARI: 🚨 QB Joey Aguilar — Out (23d ago)；🚨 QB Kedon Slovis — Out (4d ago)；· TE Lake McRee — Out (2d ago)；· OL Jon Gaines II — Out (20h ago) ｜ LV: · OL Jackson Powers-Johnson — IR (29d ago)；· DT JJ Pegues — Out (6d ago)；· DE Maxx Crosby — Out (3h ago)；· DE Kwity Paye — Questionable (45h ago)
+- **Detroit Lions @ Chicago Bears** — 模型 58% vs 市場 66%（分歧 -8%，9 家賠率）
+  - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
+  - 日級狀態（Sleeper）：CHI: 🚨 QB Case Keenum — Out (4d ago)；· RB Salvon Ahmed — Out (4d ago)；· G Jonah Jackson — Questionable (4d ago)；· DB Elijah Hicks — IR (5d ago) ｜ DET: · OL Cade Mays — IR (6d ago)；· DE Tyler Lacy — Questionable (19h ago)；· DB Brian Branch — Out (2h ago)；· WR Isaac TeSlaa — Out (14h ago)
 
 ## 📈 48 小時盤口異動（≥2%）
 
-- New York Giants @ Detroit Lions: 主隊隱含 71% → 94% (+23%)
-  - Trending 突波（24h vs 7日基線）：WR Isaac TeSlaa(DET) 131,672 drops/24h
+- Baltimore Ravens @ Cincinnati Bengals: 主隊隱含 76% → 79% (+3%)
+  - Trending 突波（24h vs 7日基線）：DEF ?(BAL) 47,721 drops/24h
+- Kansas City Chiefs @ Los Angeles Chargers: 主隊隱含 21% → 24% (+2%)
+  - Trending 突波（24h vs 7日基線）：K Justin Tucker(KC) 44,538 adds/24h
+- New Orleans Saints @ Atlanta Falcons: 主隊隱含 43% → 41% (-2%)
+  - Trending 突波（24h vs 7日基線）：RB Audric Estime(NO) 283,212 adds/24h；QB Spencer Rattler(NO) 225,520 adds/24h；DEF ?(NO) 185,580 drops/24h
+- Indianapolis Colts @ Cleveland Browns: 主隊隱含 71% → 67% (-4%)
+  - Trending 突波（24h vs 7日基線）：DEF ?(CLE) 204,792 adds/24h
+- Detroit Lions @ Chicago Bears: 主隊隱含 63% → 66% (+2%)
+  - Trending 突波（24h vs 7日基線）：RB Sione Vaki(DET) 96,943 adds/24h；WR Isaac TeSlaa(DET) 229,696 drops/24h；DEF ?(DET) 126,000 drops/24h；RB Kyle Monangai(CHI) 90,018 drops/24h
+- Denver Broncos @ New England Patriots: 主隊隱含 37% → 41% (+5%)
+- Houston Texans @ Green Bay Packers: 主隊隱含 66% → 63% (-3%)
+  - Trending 突波（24h vs 7日基線）：WR Savion Williams(GB) 208,215 adds/24h；DEF ?(HOU) 172,225 drops/24h
 
 ## 🚨 QB 缺陣調整（模型勝率已下修 110 Elo，回測校準）
 
-- **Buffalo Bills @ Miami Dolphins** — MIA: Malik Willis
-- **Minnesota Vikings @ New York Jets** — NYJ: Geno Smith
+- **New York Giants @ Dallas Cowboys** — NYG: J.J. McCarthy
 
 ## 全場次
 
 | 開賽 | 對戰 | 模型 | 市場 | 混合 |
 |---|---|---|---|---|
-| 12/29 | New York Giants @ Detroit Lions | 74% | 94% | **88%** |
-| 01/01 | Baltimore Ravens @ Cincinnati Bengals | 71% | 78% | **76%** |
-| 01/02 | Washington Commanders @ Jacksonville Jaguars | 77% | 73% | **74%** |
-| 01/03 | Kansas City Chiefs @ Los Angeles Chargers | 27% | 25% | **26%** |
-| 01/03 | New Orleans Saints @ Atlanta Falcons | 48% | 40% | **42%** |
-| 01/03 | Buffalo Bills @ Miami Dolphins | 5% | 8% | **7%** |
-| 01/03 | Seattle Seahawks @ Carolina Panthers | 38% | 39% | **38%** |
+| 01/01 | Baltimore Ravens @ Cincinnati Bengals | 71% | 79% | **77%** |
+| 01/02 | Washington Commanders @ Jacksonville Jaguars | 77% | 71% | **73%** |
+| 01/03 | Kansas City Chiefs @ Los Angeles Chargers | 27% | 24% | **24%** |
+| 01/03 | New Orleans Saints @ Atlanta Falcons | 48% | 41% | **43%** |
+| 01/03 | Buffalo Bills @ Miami Dolphins | 9% | 9% | **9%** |
+| 01/03 | Seattle Seahawks @ Carolina Panthers | 38% | 38% | **38%** |
 | 01/03 | Indianapolis Colts @ Cleveland Browns | 68% | 67% | **67%** |
+| 01/03 | New York Giants @ Dallas Cowboys | 62% | 63% | **62%** |
 | 01/03 | Los Angeles Rams @ Tampa Bay Buccaneers | 37% | 36% | **36%** |
-| 01/03 | Minnesota Vikings @ New York Jets | 25% | 35% | **32%** |
+| 01/03 | Minnesota Vikings @ New York Jets | 38% | 34% | **36%** |
 | 01/03 | Pittsburgh Steelers @ Tennessee Titans | 28% | 47% | **41%** |
-| 01/03 | Las Vegas Raiders @ Arizona Cardinals | 43% | 31% | **34%** |
+| 01/03 | Las Vegas Raiders @ Arizona Cardinals | 43% | 29% | **34%** |
 | 01/03 | Philadelphia Eagles @ San Francisco 49ers | 89% | 92% | **91%** |
-| 01/04 | Denver Broncos @ New England Patriots | 43% | 40% | **41%** |
+| 01/03 | Detroit Lions @ Chicago Bears | 58% | 66% | **63%** |
+| 01/04 | Denver Broncos @ New England Patriots | 43% | 41% | **42%** |
 | 01/05 | Houston Texans @ Green Bay Packers | 59% | 63% | **62%** |
 
 ---
