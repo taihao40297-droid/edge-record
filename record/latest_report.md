@@ -4,44 +4,49 @@
 
 回測顯示：大幅分歧時市場正確率更高。分歧場 = 查傷兵/新聞的訊號，非逆勢訊號。
 
-- **Pittsburgh Steelers @ Tennessee Titans** — 模型 28% vs 市場 45%（分歧 -18%，9 家賠率）
+- **Pittsburgh Steelers @ Tennessee Titans** — 模型 28% vs 市場 44%（分歧 -17%，9 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：TEN: · DE Truman Jones — Out (4d ago)；· DT John Franklin-Myers — Out (4d ago)；· OL Jackson Slater — IR (6d ago)；· DB James Williams Sr. — IR (13d ago) ｜ PIT: 🚨 QB Cooper Rush — Out (2d ago)；🚨 QB Mason Rudolph — Out (28h ago)；· CB Jamel Dean — Questionable (2d ago)；· CB Donte Kent — PUP (4d ago)
-- **New York Giants @ Dallas Cowboys** — 模型 46% vs 市場 63%（分歧 -16%，9 家賠率）
+  - 日級狀態（Sleeper）：TEN: · DE Truman Jones — Questionable (5d ago)；· DT John Franklin-Myers — Questionable (5d ago)；· OL Jackson Slater — IR (7d ago)；· DB James Williams Sr. — IR (14d ago) ｜ PIT: 🚨 QB Mason Rudolph — Out (2d ago)；· LB Nick Herbig — Questionable (4d ago)；· CB Jamel Dean — Questionable (3d ago)；· CB Donte Kent — PUP (5d ago)
+- **Las Vegas Raiders @ Arizona Cardinals** — 模型 43% vs 市場 30%（分歧 +14%，9 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：DAL: · WR CeeDee Lamb — Questionable (28h ago)；· DB DaRon Bland — IR (6d ago)；· OL T.J. Bass — IR (22d ago)；· DL Zacch Pickens — Out (17d ago) ｜ NYG: 🚨 QB Jaxson Dart — IR (4h ago)；🚨 QB J.J. McCarthy — Out (4h ago)；· WR LaJohntay Wester — Out (25d ago)；· WR Charlie Jones — Out (18d ago)
-- **Las Vegas Raiders @ Arizona Cardinals** — 模型 43% vs 市場 29%（分歧 +14%，9 家賠率）
+  - 日級狀態（Sleeper）：ARI: 🚨 QB Kedon Slovis — Questionable (5d ago)；· LB Cody Simon — Questionable (12d ago)；· OL Jon Gaines II — IR (2h ago)；· TE Trey McBride — Questionable (1h ago) ｜ LV: · DT Tim Keenan III — IR (24h ago)；· OL Jackson Powers-Johnson — IR (30d ago)；· DE Maxx Crosby — Questionable (4h ago)；· OL Tyler Linderbaum — IR (23h ago)
+- **New York Giants @ Dallas Cowboys** — 模型 46% vs 市場 59%（分歧 -12%，9 家賠率）
   - 傷兵情報（週報）：（本週兩隊無 Q/D/Out 級傷兵記錄——分歧可能來自陣容或其他消息）
-  - 日級狀態（Sleeper）：ARI: 🚨 QB Joey Aguilar — Out (23d ago)；🚨 QB Kedon Slovis — Out (4d ago)；· TE Lake McRee — Out (2d ago)；· OL Jon Gaines II — Out (26h ago) ｜ LV: · DT Tim Keenan III — IR (2h ago)；· OL Jackson Powers-Johnson — IR (29d ago)；· DT JJ Pegues — Out (6d ago)；· DE Maxx Crosby — Out (9h ago)
+  - 日級狀態（Sleeper）：DAL: · WR CeeDee Lamb — Questionable (2h ago)；· DB DaRon Bland — IR (7d ago)；· OL T.J. Bass — IR (23d ago)；· TE Jake Ferguson — IR (7d ago) ｜ NYG: 🚨 QB Jaxson Dart — IR (1h ago)；🚨 QB J.J. McCarthy — Out (25h ago)；· WR LaJohntay Wester — Out (26d ago)；· WR Charlie Jones — Out (19d ago)
 
 ## 📈 48 小時盤口異動（≥2%）
 
-- Baltimore Ravens @ Cincinnati Bengals: 主隊隱含 77% → 81% (+4%)
-- New York Giants @ Dallas Cowboys: 主隊隱含 57% → 63% (+5%)
-  - Trending 突波（24h vs 7日基線）：RB Tyrone Tracy Jr.(NYG) 61,668 adds/24h；QB Jameis Winston(NYG) 54,863 adds/24h
-- Detroit Lions @ Chicago Bears: 主隊隱含 65% → 67% (+2%)
-  - Trending 突波（24h vs 7日基線）：RB Sione Vaki(DET) 135,156 adds/24h；DEF ?(DET) 168,471 drops/24h；WR Isaac TeSlaa(DET) 167,608 drops/24h；RB Kyle Monangai(CHI) 117,096 drops/24h
+- Baltimore Ravens @ Cincinnati Bengals: 主隊隱含 78% → 82% (+4%)
+  - Trending 突波（24h vs 7日基線）：RB Justice Hill(BAL) 446,409 adds/24h
+- Kansas City Chiefs @ Los Angeles Chargers: 主隊隱含 25% → 23% (-2%)
+- New Orleans Saints @ Atlanta Falcons: 主隊隱含 40% → 44% (+4%)
+  - Trending 突波（24h vs 7日基線）：QB Spencer Rattler(NO) 398,704 adds/24h；RB Audric Estime(NO) 285,159 adds/24h；DEF ?(NO) 325,885 drops/24h；RB Brian Robinson Jr.(ATL) 239,148 drops/24h
+- Indianapolis Colts @ Cleveland Browns: 主隊隱含 67% → 70% (+3%)
+  - Trending 突波（24h vs 7日基線）：DEF ?(CLE) 453,292 adds/24h
+- Pittsburgh Steelers @ Tennessee Titans: 主隊隱含 47% → 44% (-2%)
+  - Trending 突波（24h vs 7日基線）：TE Gunnar Helm(TEN) 170,849 drops/24h
+- Denver Broncos @ New England Patriots: 主隊隱含 40% → 43% (+2%)
 
 ## 全場次
 
 | 開賽 | 對戰 | 模型 | 市場 | 混合 |
 |---|---|---|---|---|
-| 01/01 | Baltimore Ravens @ Cincinnati Bengals | 71% | 81% | **78%** |
-| 01/02 | Washington Commanders @ Jacksonville Jaguars | 77% | 72% | **73%** |
-| 01/03 | Kansas City Chiefs @ Los Angeles Chargers | 27% | 24% | **25%** |
-| 01/03 | New Orleans Saints @ Atlanta Falcons | 48% | 40% | **42%** |
+| 01/01 | Baltimore Ravens @ Cincinnati Bengals | 71% | 82% | **79%** |
+| 01/02 | Washington Commanders @ Jacksonville Jaguars | 77% | 73% | **74%** |
+| 01/03 | Kansas City Chiefs @ Los Angeles Chargers | 27% | 23% | **24%** |
+| 01/03 | New Orleans Saints @ Atlanta Falcons | 48% | 44% | **45%** |
 | 01/03 | Buffalo Bills @ Miami Dolphins | 9% | 9% | **9%** |
 | 01/03 | Seattle Seahawks @ Carolina Panthers | 38% | 37% | **37%** |
-| 01/03 | Indianapolis Colts @ Cleveland Browns | 68% | 67% | **67%** |
-| 01/03 | New York Giants @ Dallas Cowboys | 46% | 63% | **58%** |
+| 01/03 | Indianapolis Colts @ Cleveland Browns | 68% | 70% | **69%** |
+| 01/03 | New York Giants @ Dallas Cowboys | 46% | 59% | **55%** |
 | 01/03 | Los Angeles Rams @ Tampa Bay Buccaneers | 37% | 36% | **36%** |
-| 01/03 | Minnesota Vikings @ New York Jets | 38% | 34% | **36%** |
-| 01/03 | Pittsburgh Steelers @ Tennessee Titans | 28% | 45% | **40%** |
-| 01/03 | Las Vegas Raiders @ Arizona Cardinals | 43% | 29% | **34%** |
-| 01/03 | Detroit Lions @ Chicago Bears | 58% | 67% | **65%** |
+| 01/03 | Minnesota Vikings @ New York Jets | 38% | 35% | **36%** |
+| 01/03 | Pittsburgh Steelers @ Tennessee Titans | 28% | 44% | **39%** |
+| 01/03 | Las Vegas Raiders @ Arizona Cardinals | 43% | 30% | **34%** |
+| 01/03 | Detroit Lions @ Chicago Bears | 58% | 68% | **65%** |
 | 01/03 | Philadelphia Eagles @ San Francisco 49ers | 89% | 92% | **91%** |
-| 01/04 | Denver Broncos @ New England Patriots | 43% | 42% | **43%** |
-| 01/05 | Houston Texans @ Green Bay Packers | 59% | 63% | **62%** |
+| 01/04 | Denver Broncos @ New England Patriots | 43% | 43% | **43%** |
+| 01/05 | Houston Texans @ Green Bay Packers | 59% | 62% | **61%** |
 
 ---
 Data: nflverse (CC-BY 4.0) · Odds: The Odds API
