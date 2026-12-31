@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T23:41+00:00",
+ "generated_utc": "2026-12-31T02:20+00:00",
  "slate": [
   {
    "home": "Cincinnati Bengals",
@@ -23,9 +23,9 @@
    "home": "Los Angeles Chargers",
    "away": "Kansas City Chiefs",
    "model": 0.26537366101853466,
-   "market": 0.23279328426646598,
-   "blend": 0.24256739729208657,
-   "edge": 0.03258037675206868,
+   "market": 0.2336448598130841,
+   "blend": 0.24316350017471927,
+   "edge": 0.031728801205450546,
    "kickoff": "2027-01-03T01:01:00+00:00"
   },
   {
@@ -68,9 +68,9 @@
    "home": "Dallas Cowboys",
    "away": "New York Giants",
    "model": 0.4635845101218379,
-   "market": 0.5882115462252725,
-   "blend": 0.5508234353942421,
-   "edge": -0.12462703610343462,
+   "market": 0.5815341524816192,
+   "blend": 0.5461492597736848,
+   "edge": -0.11794964235978134,
    "kickoff": "2027-01-03T18:01:00+00:00"
   },
   {
@@ -95,9 +95,9 @@
    "home": "Tennessee Titans",
    "away": "Pittsburgh Steelers",
    "model": 0.2754617382569765,
-   "market": 0.44282365199270646,
-   "blend": 0.39261507787198746,
-   "edge": -0.16736191373572995,
+   "market": 0.44357932957757024,
+   "blend": 0.39314405218139215,
+   "edge": -0.16811759132059373,
    "kickoff": "2027-01-03T18:01:00+00:00"
   },
   {
@@ -140,9 +140,9 @@
    "home": "Green Bay Packers",
    "away": "Houston Texans",
    "model": 0.5919513392520453,
-   "market": 0.6237186972881796,
-   "blend": 0.6141884898773393,
-   "edge": -0.031767358036134286,
+   "market": 0.6233894945490586,
+   "blend": 0.6139580479599546,
+   "edge": -0.031438155297013215,
    "kickoff": "2027-01-05T01:16:00+00:00"
   }
  ],
@@ -151,7 +151,7 @@
    "away": "Pittsburgh Steelers",
    "home": "Tennessee Titans",
    "model": 0.2754617382569765,
-   "market": 0.44282365199270646,
+   "market": 0.44357932957757024,
    "qb": null,
    "story": "Our model prices Tennessee Titans 17 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Mason Rudolph \u2014 Out (2d ago). QB uncertainty moves lines faster than anything. The line itself moved 2% in the last 48h (47% \u2192 44%), so whatever it is, money is acting on it."
   },
@@ -161,15 +161,15 @@
    "model": 0.4343280186457864,
    "market": 0.29556650246305427,
    "qb": null,
-   "story": "Our model prices Arizona Cardinals 14 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Kedon Slovis \u2014 Questionable (5d ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: -9% around 2026-12-28 01:59 UTC \u2014 our snapshot archive has the full path."
+   "story": "Our model prices Arizona Cardinals 14 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Kedon Slovis \u2014 Questionable (3h ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: -9% around 2026-12-28 01:59 UTC \u2014 our snapshot archive has the full path."
   },
   {
    "away": "New York Giants",
    "home": "Dallas Cowboys",
    "model": 0.4635845101218379,
-   "market": 0.5882115462252725,
+   "market": 0.5815341524816192,
    "qb": null,
-   "story": "Our model prices Dallas Cowboys 12 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Jaxson Dart \u2014 IR (1h ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: +5% around 2026-12-29 21:01 UTC \u2014 our snapshot archive has the full path."
+   "story": "Our model prices Dallas Cowboys 12 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Jaxson Dart \u2014 IR (4h ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: +5% around 2026-12-29 21:01 UTC \u2014 our snapshot archive has the full path."
   }
  ]
 }
