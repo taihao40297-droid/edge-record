@@ -1,22 +1,22 @@
 {
- "generated_utc": "2026-12-31T02:20+00:00",
+ "generated_utc": "2026-12-31T20:45+00:00",
  "slate": [
   {
    "home": "Cincinnati Bengals",
    "away": "Baltimore Ravens",
    "model": 0.713478906492054,
-   "market": 0.8204338423225637,
-   "blend": 0.7883473615734107,
-   "edge": -0.10695493583050963,
+   "market": 0.8249655690497059,
+   "blend": 0.7915195702824103,
+   "edge": -0.11148666255765183,
    "kickoff": "2027-01-01T01:16:00+00:00"
   },
   {
    "home": "Jacksonville Jaguars",
    "away": "Washington Commanders",
    "model": 0.7669729043136696,
-   "market": 0.725752508361204,
-   "blend": 0.7381186271469437,
-   "edge": 0.04122039595246563,
+   "market": 0.7241379310344829,
+   "blend": 0.7369884230182389,
+   "edge": 0.04283497327918673,
    "kickoff": "2027-01-02T21:31:00+00:00"
   },
   {
@@ -32,9 +32,9 @@
    "home": "Atlanta Falcons",
    "away": "New Orleans Saints",
    "model": 0.478190045942647,
-   "market": 0.43795620437956206,
-   "blend": 0.4500263568484876,
-   "edge": 0.04023384156308496,
+   "market": 0.4493432675320685,
+   "blend": 0.45799730105524206,
+   "edge": 0.028846778410578533,
    "kickoff": "2027-01-03T18:01:00+00:00"
   },
   {
@@ -50,72 +50,72 @@
    "home": "Carolina Panthers",
    "away": "Seattle Seahawks",
    "model": 0.3757437951434738,
-   "market": 0.36922462828061076,
-   "blend": 0.3711803783394697,
-   "edge": 0.006519166862863024,
+   "market": 0.35358219336888475,
+   "blend": 0.36023067390126146,
+   "edge": 0.022161601774589035,
    "kickoff": "2027-01-03T18:01:00+00:00"
   },
   {
    "home": "Cleveland Browns",
    "away": "Indianapolis Colts",
    "model": 0.682035385876721,
-   "market": 0.6984343371751972,
-   "blend": 0.6935146517856543,
-   "edge": -0.01639895129847624,
+   "market": 0.7147663277993125,
+   "blend": 0.704947045222535,
+   "edge": -0.03273094192259152,
    "kickoff": "2027-01-03T18:01:00+00:00"
   },
   {
    "home": "Dallas Cowboys",
    "away": "New York Giants",
    "model": 0.4635845101218379,
-   "market": 0.5815341524816192,
-   "blend": 0.5461492597736848,
-   "edge": -0.11794964235978134,
+   "market": 0.5882115462252725,
+   "blend": 0.5508234353942421,
+   "edge": -0.12462703610343462,
    "kickoff": "2027-01-03T18:01:00+00:00"
   },
   {
    "home": "Tampa Bay Buccaneers",
    "away": "Los Angeles Rams",
    "model": 0.3687569333123812,
-   "market": 0.35714285714285715,
-   "blend": 0.36062707999371435,
-   "edge": 0.011614076169524035,
+   "market": 0.3591970888601948,
+   "blend": 0.3620650421958507,
+   "edge": 0.009559844452186383,
    "kickoff": "2027-01-03T18:01:00+00:00"
   },
   {
    "home": "New York Jets",
    "away": "Minnesota Vikings",
    "model": 0.38479365855119896,
-   "market": 0.348909106969349,
-   "blend": 0.359674472443904,
-   "edge": 0.035884551581849944,
+   "market": 0.35714285714285715,
+   "blend": 0.3654380975653597,
+   "edge": 0.027650801408341807,
    "kickoff": "2027-01-03T18:01:00+00:00"
   },
   {
    "home": "Tennessee Titans",
    "away": "Pittsburgh Steelers",
    "model": 0.2754617382569765,
-   "market": 0.44357932957757024,
-   "blend": 0.39314405218139215,
-   "edge": -0.16811759132059373,
+   "market": 0.42928940388105546,
+   "blend": 0.38314110419383174,
+   "edge": -0.15382766562407896,
    "kickoff": "2027-01-03T18:01:00+00:00"
   },
   {
    "home": "Arizona Cardinals",
    "away": "Las Vegas Raiders",
    "model": 0.4343280186457864,
-   "market": 0.29556650246305427,
-   "blend": 0.3371949573178739,
-   "edge": 0.13876151618273214,
+   "market": 0.31110164074152996,
+   "blend": 0.3480695541128069,
+   "edge": 0.12322637790425645,
    "kickoff": "2027-01-03T21:06:00+00:00"
   },
   {
    "home": "Chicago Bears",
    "away": "Detroit Lions",
    "model": 0.5791017386956739,
-   "market": 0.6827148572216858,
-   "blend": 0.6516309216638823,
-   "edge": -0.10361311852601185,
+   "market": 0.6868008948545861,
+   "blend": 0.6544911480069124,
+   "edge": -0.10769915615891212,
    "kickoff": "2027-01-03T21:26:00+00:00"
   },
   {
@@ -131,18 +131,18 @@
    "home": "New England Patriots",
    "away": "Denver Broncos",
    "model": 0.43470884206024507,
-   "market": 0.4268502581755593,
-   "blend": 0.429207833340965,
-   "edge": 0.007858583884685744,
+   "market": 0.42888402625820565,
+   "blend": 0.4306314709988175,
+   "edge": 0.005824815802039418,
    "kickoff": "2027-01-04T01:21:00+00:00"
   },
   {
    "home": "Green Bay Packers",
    "away": "Houston Texans",
    "model": 0.5919513392520453,
-   "market": 0.6233894945490586,
-   "blend": 0.6139580479599546,
-   "edge": -0.031438155297013215,
+   "market": 0.6237186972881796,
+   "blend": 0.6141884898773393,
+   "edge": -0.031767358036134286,
    "kickoff": "2027-01-05T01:16:00+00:00"
   }
  ],
@@ -151,25 +151,25 @@
    "away": "Pittsburgh Steelers",
    "home": "Tennessee Titans",
    "model": 0.2754617382569765,
-   "market": 0.44357932957757024,
+   "market": 0.42928940388105546,
    "qb": null,
-   "story": "Our model prices Tennessee Titans 17 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Mason Rudolph \u2014 Out (2d ago). QB uncertainty moves lines faster than anything. The line itself moved 2% in the last 48h (47% \u2192 44%), so whatever it is, money is acting on it."
-  },
-  {
-   "away": "Las Vegas Raiders",
-   "home": "Arizona Cardinals",
-   "model": 0.4343280186457864,
-   "market": 0.29556650246305427,
-   "qb": null,
-   "story": "Our model prices Arizona Cardinals 14 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Kedon Slovis \u2014 Questionable (3h ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: -9% around 2026-12-28 01:59 UTC \u2014 our snapshot archive has the full path."
+   "story": "Our model prices Tennessee Titans 15 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Mason Rudolph \u2014 Out (3d ago). QB uncertainty moves lines faster than anything. The line itself moved 4% in the last 48h (47% \u2192 43%), so whatever it is, money is acting on it."
   },
   {
    "away": "New York Giants",
    "home": "Dallas Cowboys",
    "model": 0.4635845101218379,
-   "market": 0.5815341524816192,
+   "market": 0.5882115462252725,
    "qb": null,
-   "story": "Our model prices Dallas Cowboys 12 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Jaxson Dart \u2014 IR (4h ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: +5% around 2026-12-29 21:01 UTC \u2014 our snapshot archive has the full path."
+   "story": "Our model prices Dallas Cowboys 12 points lower than the market does. Most likely culprit: fresh quarterback news \u2014 QB Jaxson Dart \u2014 IR (2h ago). QB uncertainty moves lines faster than anything. The line itself moved 4% in the last 48h (63% \u2192 59%), so whatever it is, money is acting on it."
+  },
+  {
+   "away": "Las Vegas Raiders",
+   "home": "Arizona Cardinals",
+   "model": 0.4343280186457864,
+   "market": 0.31110164074152996,
+   "qb": null,
+   "story": "Our model prices Arizona Cardinals 12 points higher than the market does. Most likely culprit: fresh quarterback news \u2014 QB Kedon Slovis \u2014 Questionable (21h ago). QB uncertainty moves lines faster than anything. Sharpest recorded swing on this line: -9% around 2026-12-28 01:59 UTC \u2014 our snapshot archive has the full path."
   }
  ]
 }
